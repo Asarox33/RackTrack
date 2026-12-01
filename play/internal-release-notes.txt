@@ -1,6 +1,6 @@
 <fr-FR>
-RackTrack 2.0.0 — train 2.0 (rc). DS, i18n, packs règles, défauts par mode. Casse d’ouverture toujours haut/gauche ; confirmation avant Nouveau match.
+RackTrack 2.0.0 — Internal. DS + i18n, packs règles (FFB), défauts par mode. Casse d’ouverture haut/gauche ; confirmation Nouveau match. Ads + Remove ads.
 </fr-FR>
 <en-US>
-RackTrack 2.0.0 — 2.0 train (rc). DS, i18n, ruleset packs, per-mode defaults. Opening breaker always top/left; confirm before New match.
+RackTrack 2.0.0 — Internal. DS + i18n, ruleset packs (FFB), per-mode defaults. Opening breaker top/left; New match confirm. Ads + Remove ads.
 </en-US>

@@ -6,7 +6,7 @@ CI (`cut-release.yml` / `release.yml`) copies that section into the GitHub Relea
 
 Format: [Keep a Changelog](https://keepachangelog.com/)-style headings under each version.
 
-## 2.0.0 — 2026-08-26
+## 2.0.0 — 2026-12-01
 
 ### Features
 
@@ -41,8 +41,17 @@ Format: [Keep a Changelog](https://keepachangelog.com/)-style headings under eac
 
 ### Notes
 
-- Developed on **`rc/2.0.0`**. Do **not** merge to `main` / ship Play production as 2.0 until
-  **1.2.x** production gate is complete. `versionCode` **200000** (formula smoke 0).
+- Play candidate (owner 2026-12-01): ship **2.0.0** to Internal / Closed without waiting for
+  1.2 Production. Closed **12×14** still required before Production. `versionCode` **200000**.
+
+## 1.2.3 — 2026-09-09
+
+### Fixes
+
+- **Opening breaker seat** — the player who breaks first is always shown top (portrait) or
+  left (landscape), regardless of name order on setup.
+- **New match confirm** — leaving an in-progress match or training asks for confirmation so
+  a mis-tap does not discard the live board.
 
 ## 1.2.2 — 2026-08-21
 
