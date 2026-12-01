@@ -35,7 +35,7 @@ When editing `docs/06-roadmap-todo.md` or related plans:
 ### Toolchain
 
 - JDK **25** (`JAVA_HOME=~/tools/jdk-25`), Gradle **9.9.3** wrapper, Android SDK **36**
-- AGP **9.3.0** (Studio cap on this machine; do not jump to 9.5.x until Studio supports it) —
+- AGP **9.3.3** (Studio-supported 9.3.x line; do not jump to 9.5.x until Studio supports it) —
   has built-in Kotlin — do **not** apply `org.jetbrains.kotlin.android`; keep Compose compiler plugin
 - KMP `:shared` uses `org.jetbrains.kotlin.multiplatform` +
   `com.android.kotlin.multiplatform.library` (android + jvm; iOS target = train **3.0.0**)
