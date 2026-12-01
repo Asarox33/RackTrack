@@ -1,0 +1,304 @@
+# RackTrack — Google Play store listing copy
+# Short ≤80 · Full ≤4000 · Locales = app UI languages (pt → pt-BR for Play)
+# Full FR base: owner draft 1.x, updated for 2.0 (packs, themes, i18n, ads/IAP)
+
+======== en-US ========
+SHORT (51/80)
+American pool scoreboard: 8/9/10 & 14/1 + 14/1 solo
+
+FULL
+RackTrack — the American pool scoreboard that sits next to the table.
+
+Follow an 8-ball, 9-ball, 10-ball, or continuous 14/1 match (plus 14/1 solo).
+Fast taps, scores always visible, landscape or portrait.
+
+Modes
+• 8-ball — +1, Run out, Foul, Early 8, Dry break
+• 9-ball — +1, Run out, Foul, Golden / Dry break, push-out (3 fouls = rack loss)
+• 10-ball — +1, Run out, Foul, push-out (3 fouls = rack loss)
+• 14/1 continuous — points, PASS / FOUL, BREAK −2; distance and innings
+• 14/1 solo — solo training, same rules
+
+During the match
+• Split screen on felt (several cloth colors)
+• Three visual themes (Blue glossy, Warm light, Dark teal)
+• Break / hand indicator
+• Undo last action
+• Club pause (unlimited duration, no stats)
+
+After the match
+• Match summary
+• Share or save PDF
+• Local history (filters, stats, delete)
+
+Settings
+• Theme, language, keep screen on, haptics
+• Per-mode match defaults (8 / 9 / 10 / 14/1)
+• Ruleset packs: FFB, WPA, APA, BCA/CSI, Matchroom (9) + official link
+• Remove ads / Restore (optional one-time purchase)
+• About (OFL font licenses, credits)
+
+Ads
+An optional interstitial may appear when you start a match or training (never during live scoring). Remove ads forever with the in-app purchase.
+
+No account. Data stays on your device.
+
+Publisher: MappM · Contact: mappm.pro@gmail.com
+
+======== fr-FR ========
+SHORT (67/80)
+Tableau de score billard américain : Jeu 8/9/10 et 14/1 + 14/1 solo
+
+FULL
+RackTrack — le tableau de score pour le billard américain, à côté de la table.
+
+Suivez une partie de jeu de 8, 9, 10, ou 14/1 continue (et 14/1 solo).
+Gestes rapides, scores toujours visibles, orientation paysage ou portrait.
+
+Modes
+• 8-ball — +1, Run out, Faute, Early 8, Dry break
+• 9-ball — +1, Run out, Faute, Golden / Dry break, push-out (3 fautes = rack perdu)
+• 10-ball — +1, Run out, Faute, push-out (3 fautes = rack perdu)
+• 14/1 continu — points, PASS / FOUL, BREAK −2 ; distance et reprises
+• 14/1 solo — entraînement seul, mêmes règles
+
+Pendant la partie
+• Écran partagé sur feutre (plusieurs couleurs)
+• Trois thèmes visuels (Blue glossy, Warm light, Dark teal)
+• Indicateur de break / main
+• Annulation de la dernière action
+• Pause club (durée indéfinie, sans stats)
+
+Après la partie
+• Résumé de match
+• Partage ou enregistrement PDF
+• Historique local (filtres, stats, suppression)
+
+Réglages
+• Thème, langue, écran allumé, retours haptiques
+• Défauts de match par mode (8 / 9 / 10 / 14/1)
+• Packs de règles : FFB, WPA, APA, BCA/CSI, Matchroom (9) + lien officiel
+• Sans pubs / Restaurer (achat unique optionnel)
+• À propos (licences de polices OFL, crédits)
+
+Publicités
+Un interstitial optionnel peut s’afficher au démarrage d’un match ou d’un entraînement (jamais pendant le scoring live). Vous pouvez le supprimer à vie via Sans pubs.
+
+Sans compte. Données sur l’appareil.
+
+Éditeur : MappM · Contact : mappm.pro@gmail.com
+
+======== de-DE ========
+SHORT (51/80)
+American-Pool-Scoreboard: 8/9/10 & 14/1 + 14/1 Solo
+
+FULL
+RackTrack — das American-Pool-Scoreboard neben dem Tisch.
+
+Verfolge ein 8-Ball-, 9-Ball-, 10-Ball- oder Continuous-14/1-Match (plus 14/1 Solo).
+Schnelle Gesten, Scores immer sichtbar, Quer- oder Hochformat.
+
+Modi
+• 8-Ball — +1, Run out, Foul, Early 8, Dry break
+• 9-Ball — +1, Run out, Foul, Golden / Dry break, Push-out (3 Fouls = Rack verloren)
+• 10-Ball — +1, Run out, Foul, Push-out (3 Fouls = Rack verloren)
+• 14/1 continuous — Punkte, PASS / FOUL, BREAK −2; Distanz und Innings
+• 14/1 Solo — Solo-Training, gleiche Regeln
+
+Während des Matches
+• Geteilter Bildschirm auf Filztuch (mehrere Farben)
+• Drei visuelle Themes (Blue glossy, Warm light, Dark teal)
+• Break- / Hand-Anzeige
+• Letzte Aktion rückgängig machen
+• Club-Pause (unbegrenzte Dauer, ohne Stats)
+
+Nach dem Match
+• Match-Zusammenfassung
+• PDF teilen oder speichern
+• Lokale Historie (Filter, Stats, Löschen)
+
+Einstellungen
+• Theme, Sprache, Bildschirm an, Haptik
+• Match-Defaults pro Modus (8 / 9 / 10 / 14/1)
+• Regelpakete: FFB, WPA, APA, BCA/CSI, Matchroom (9) + offizieller Link
+• Werbung entfernen / Wiederherstellen (optionaler Einmalkauf)
+• Info (OFL-Schriftlizenzen, Credits)
+
+Werbung
+Optional kann beim Start von Match oder Training ein Interstitial erscheinen (nie während des Live-Scorings). Dauerhaft entfernen über „Werbung entfernen“.
+
+Kein Konto. Daten bleiben auf dem Gerät.
+
+Herausgeber: MappM · Kontakt: mappm.pro@gmail.com
+
+======== es-ES ========
+SHORT (50/80)
+Marcador pool americano: 8/9/10 y 14/1 + 14/1 solo
+
+FULL
+RackTrack — el marcador de pool americano junto a la mesa.
+
+Sigue una partida de 8-ball, 9-ball, 10-ball o 14/1 continuo (y 14/1 solo).
+Gestos rápidos, marcadores siempre visibles, horizontal o vertical.
+
+Modos
+• 8-ball — +1, Run out, Falta, Early 8, Dry break
+• 9-ball — +1, Run out, Falta, Golden / Dry break, push-out (3 faltas = rack perdido)
+• 10-ball — +1, Run out, Falta, push-out (3 faltas = rack perdido)
+• 14/1 continuo — puntos, PASS / FOUL, BREAK −2; distancia e innings
+• 14/1 solo — entrenamiento en solitario, mismas reglas
+
+Durante la partida
+• Pantalla dividida sobre el paño (varios colores)
+• Tres temas visuales (Blue glossy, Warm light, Dark teal)
+• Indicador de break / mano
+• Deshacer la última acción
+• Pausa de club (duración indefinida, sin stats)
+
+Después de la partida
+• Resumen del partido
+• Compartir o guardar PDF
+• Historial local (filtros, stats, borrado)
+
+Ajustes
+• Tema, idioma, pantalla encendida, hápticos
+• Valores por defecto por modo (8 / 9 / 10 / 14/1)
+• Packs de reglas: FFB, WPA, APA, BCA/CSI, Matchroom (9) + enlace oficial
+• Quitar anuncios / Restaurar (compra única opcional)
+• Acerca de (licencias de fuentes OFL, créditos)
+
+Anuncios
+Puede mostrarse un interstitial opcional al iniciar un partido o entrenamiento (nunca durante el scoring en vivo). Quítalo para siempre con Quitar anuncios.
+
+Sin cuenta. Los datos permanecen en el dispositivo.
+
+Editor: MappM · Contacto: mappm.pro@gmail.com
+
+======== it-IT ========
+SHORT (51/80)
+Tabellone pool americano: 8/9/10 e 14/1 + 14/1 solo
+
+FULL
+RackTrack — il tabellone di pool americano accanto al tavolo.
+
+Segui una partita di 8-ball, 9-ball, 10-ball o 14/1 continuo (e 14/1 solo).
+Gesti rapidi, punteggi sempre visibili, orizzontale o verticale.
+
+Modalità
+• 8-ball — +1, Run out, Fallo, Early 8, Dry break
+• 9-ball — +1, Run out, Fallo, Golden / Dry break, push-out (3 falli = rack perso)
+• 10-ball — +1, Run out, Fallo, push-out (3 falli = rack perso)
+• 14/1 continuo — punti, PASS / FOUL, BREAK −2; distanza e innings
+• 14/1 solo — allenamento da soli, stesse regole
+
+Durante la partita
+• Schermo diviso sul panno (più colori)
+• Tre temi visivi (Blue glossy, Warm light, Dark teal)
+• Indicatore di break / mano
+• Annulla l’ultima azione
+• Pausa club (durata indefinita, senza stats)
+
+Dopo la partita
+• Riepilogo del match
+• Condividi o salva PDF
+• Cronologia locale (filtri, stats, eliminazione)
+
+Impostazioni
+• Tema, lingua, schermo acceso, aptica
+• Default di match per modalità (8 / 9 / 10 / 14/1)
+• Pacchetti regole: FFB, WPA, APA, BCA/CSI, Matchroom (9) + link ufficiale
+• Senza ads / Ripristina (acquisto una tantum opzionale)
+• Informazioni (licenze font OFL, crediti)
+
+Annunci
+Un interstitial opzionale può apparire all’avvio di un match o di un allenamento (mai durante lo scoring live). Rimuovilo per sempre con Senza ads.
+
+Nessun account. I dati restano sul dispositivo.
+
+Editore: MappM · Contatto: mappm.pro@gmail.com
+
+======== nl-NL ========
+SHORT (52/80)
+Amerikaans pool-scorebord: 8/9/10 & 14/1 + 14/1 solo
+
+FULL
+RackTrack — het American-pool-scorebord naast de tafel.
+
+Volg een 8-ball-, 9-ball-, 10-ball- of continuous 14/1-wedstrijd (plus 14/1 solo).
+Snelle gebaren, scores altijd zichtbaar, liggend of staand.
+
+Modi
+• 8-ball — +1, Run out, Foul, Early 8, Dry break
+• 9-ball — +1, Run out, Foul, Golden / Dry break, push-out (3 fouls = rack verloren)
+• 10-ball — +1, Run out, Foul, push-out (3 fouls = rack verloren)
+• 14/1 continuous — punten, PASS / FOUL, BREAK −2; afstand en innings
+• 14/1 solo — solotraining, dezelfde regels
+
+Tijdens de wedstrijd
+• Gesplitst scherm op het laken (meerdere kleuren)
+• Drie visuele thema’s (Blue glossy, Warm light, Dark teal)
+• Break- / handindicator
+• Laatste actie ongedaan maken
+• Clubpauze (onbeperkte duur, zonder stats)
+
+Na de wedstrijd
+• Matchsamenvatting
+• PDF delen of opslaan
+• Lokale geschiedenis (filters, stats, verwijderen)
+
+Instellingen
+• Thema, taal, scherm aan, haptiek
+• Matchdefaults per modus (8 / 9 / 10 / 14/1)
+• Regelpacks: FFB, WPA, APA, BCA/CSI, Matchroom (9) + officiële link
+• Ads uit / Herstellen (optionele eenmalige aankoop)
+• Over (OFL-lettertypelicenties, credits)
+
+Advertenties
+Optioneel kan een interstitial verschijnen bij het starten van een match of training (nooit tijdens live scoring). Verwijder ads voorgoed via Ads uit.
+
+Geen account. Gegevens blijven op het toestel.
+
+Uitgever: MappM · Contact: mappm.pro@gmail.com
+
+======== pt-BR ========
+SHORT (51/80)
+Placar de pool americano: 8/9/10 e 14/1 + 14/1 solo
+
+FULL
+RackTrack — o placar de pool americano ao lado da mesa.
+
+Acompanhe uma partida de 8-ball, 9-ball, 10-ball ou 14/1 contínuo (e 14/1 solo).
+Gestos rápidos, placares sempre visíveis, paisagem ou retrato.
+
+Modos
+• 8-ball — +1, Run out, Falta, Early 8, Dry break
+• 9-ball — +1, Run out, Falta, Golden / Dry break, push-out (3 faltas = rack perdido)
+• 10-ball — +1, Run out, Falta, push-out (3 faltas = rack perdido)
+• 14/1 contínuo — pontos, PASS / FOUL, BREAK −2; distância e innings
+• 14/1 solo — treino sozinho, mesmas regras
+
+Durante a partida
+• Tela dividida no feltro (várias cores)
+• Três temas visuais (Blue glossy, Warm light, Dark teal)
+• Indicador de break / mão
+• Desfazer a última ação
+• Pausa de clube (duração indefinida, sem stats)
+
+Depois da partida
+• Resumo da partida
+• Compartilhar ou salvar PDF
+• Histórico local (filtros, stats, exclusão)
+
+Ajustes
+• Tema, idioma, tela ligada, hápticos
+• Padrões de partida por modo (8 / 9 / 10 / 14/1)
+• Pacotes de regras: FFB, WPA, APA, BCA/CSI, Matchroom (9) + link oficial
+• Sem anúncios / Restaurar (compra única opcional)
+• Sobre (licenças de fontes OFL, créditos)
+
+Anúncios
+Um interstitial opcional pode aparecer ao iniciar uma partida ou treino (nunca durante o scoring ao vivo). Remova para sempre com Sem anúncios.
+
+Sem conta. Os dados ficam no dispositivo.
+
+Editor: MappM · Contato: mappm.pro@gmail.com

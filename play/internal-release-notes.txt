@@ -1,6 +1,6 @@
 <fr-FR>
-RackTrack 2.0.0 — Internal. DS + i18n, packs règles (FFB), défauts par mode. Casse d’ouverture haut/gauche ; confirmation Nouveau match. Ads + Remove ads.
+RackTrack 2.0.0 — Internal smoke (200001). Même produit 2.0 + correctif org.json (CVE). Ads + Remove ads.
 </fr-FR>
 <en-US>
-RackTrack 2.0.0 — Internal. DS + i18n, ruleset packs (FFB), per-mode defaults. Opening breaker top/left; New match confirm. Ads + Remove ads.
+RackTrack 2.0.0 — Internal smoke (200001). Same 2.0 product + org.json security fix. Ads + Remove ads.
 </en-US>
