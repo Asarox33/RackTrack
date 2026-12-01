@@ -34,8 +34,8 @@ When editing `docs/06-roadmap-todo.md` or related plans:
 
 ### Toolchain
 
-- JDK **25** (`JAVA_HOME=~/tools/jdk-25`), Gradle **9.7.1** wrapper, Android SDK **36**
-- AGP **9.3.2** has built-in Kotlin — do **not** apply `org.jetbrains.kotlin.android`; keep Compose compiler plugin
+- JDK **25** (`JAVA_HOME=~/tools/jdk-25`), Gradle **9.9.3** wrapper, Android SDK **36**
+- AGP **9.5.3** has built-in Kotlin — do **not** apply `org.jetbrains.kotlin.android`; keep Compose compiler plugin
 - KMP `:shared` uses `org.jetbrains.kotlin.multiplatform` +
   `com.android.kotlin.multiplatform.library` (android + jvm; iOS target = train **3.0.0**)
 - Under Gradle 9, keep `testRuntimeOnly` / `runtimeOnly` JUnit Platform launcher

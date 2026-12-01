@@ -274,6 +274,8 @@ Only reopen with an explicit owner decision. Not a near-term train.
   Rack/Track split. Play screenshots deferred to 2.0 listing publish.
 - 2026-08-26: Toolchain — Android Studio upgrade applied: **AGP 9.3.2** + Gradle wrapper
   **9.7.1** (`libs.versions.toml` / `gradle-wrapper.properties`); `AGENTS.md` synced.
+- 2026-12-02: Toolchain — **AGP 9.5.3** + Gradle wrapper **9.9.3**; Play phone screenshots
+  added under `assets/play_phone_*.png`.
 - 2026-08-25: Owner — **DS v1 freeze** on `rc/2.0.0`: Blue glossy / **Warm light** /
   Dark teal; filigree on all three; HUD stat strip; iterate later, no silent palette reset.
 - 2026-08-22: Owner mocks (ChatGPT A–F) — keep **B** (filigree + textured détourage) +
