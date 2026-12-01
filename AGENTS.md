@@ -18,9 +18,9 @@ Orientation: `fullSensor`. No per-shot ball/pocket entry.
 
 Read **`docs/00-release-trains.md`** first.
 
-- **1.2.0** — monetization implementation (`docs/09-monetization.md`); first Play production gate
-- **2.0.0** on `rc/2.0.0` — i18n, multi-ruleset, KMP `:shared` (android+jvm), DS —
-  **not** on the 1.2 Play gate; **not** CMP UI / iOS
+- **1.2.0** — monetization implementation (`docs/09-monetization.md`); started Play train
+- **2.0.0** — Play candidate (owner 2026-12-01): i18n, multi-ruleset, KMP `:shared`, DS;
+  Internal → Closed 12×14 → Production. **Not** CMP UI / iOS
 - **3.0.0** — Compose Multiplatform UI + iOS (Mac); see `docs/00-release-trains.md`
 
 ### Anti-drift (mandatory)
